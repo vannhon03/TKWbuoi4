@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>ĐĂNG KÝ THÀNH VIÊN</h2>
+        <form action="process.html" method="post"> 
+            <div>
+                Họ và tên:
+                <input type="text" name="fullname" value="Nguyễn Văn A">
+            </div>
+            <div>
+                Email:
+                <input type="email" name="email" value="vanA@gmail.com">
+            </div>
+            <div>
+                Mật khẩu:
+                <input type="password" name="password" value="123">
+            </div>
+            <div>
+                Giới tính:
+                <input type="radio" name="gender" value="Nam" id="male">Nam
+                <input type="radio" name="gender" value="Nữ" id="female">Nữ
+            </div>
+            <div>
+                Sở thích:
+                <div>
+                    <input type="checkbox" name="hobby" value="Sport"> Thể thao<br>
+                    <input type="checkbox" name="hobby" value="Music"> Âm nhạc<br>
+                    <input type="checkbox" name="hobby" value="Travel"> Du lịch<br>
+                </div>
+            </div>
+            <div>
+                <input type="submit" value="Submit">
+                <input type="reset" value="reset">
+            </div>
+        </form>
+</body>
+</html>

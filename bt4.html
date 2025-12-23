@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/login.php" method="POST">
+        <div>
+            Tên người dùng:
+            <input type ="text" name="username" value="NguyenvanB">
+        </div>
+        <div style="display: flex;">
+            Mức độ hài lòng:
+            <input type ="radio" name="satisfaction" value="verry_good">Rất hài lòng<br>
+            <input type ="radio" name="satisfaction" value="normal">Hài lòng<br>
+            <input type ="radio" name="satisfaction" value="bad">Không hài lòng<br>
+        </div>
+        <div style="display: flex;">
+            Đánh giá website:<br>
+            <textarea name="feedback" rows="4" placeholder="Vui lòng để lại ý kiến của bạn về website"></textarea>
+        </div>
+        <div>
+            <input type ="submit" value="Gửi">
+        </div>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="login_store" method="post">
+    <h3>FORM ĐẶT HÀNG</h3>
+    <div>Tên khách hàng: <input type="text" name="customer_name"><br><br>
+    </div>
+    <div>Số điện thoại: <input type="tel" name="phone"><br><br>
+    </div>
+    <div>Sản phẩm: 
+        <select name="product">
+            <option value="ao">Áo</option>
+            <option value="quan">Quần</option>
+            <option value="giay">Giày</option>
+        </select><br><br>
+    </div>
+    <div>
+        Số lượng: 
+            <input type="number" name="quantity" min="1" value="1"><br><br>
+    </div>
+    <div>
+        Thanh toán: 
+        <input type="radio" name="payment" value="cash"> Tiền mặt
+        <input type="radio" name="payment" value="bank"> Chuyển khoản <br><br>
+    </div>
+    <div>
+        Ghi chú:<br>
+        <textarea name="note" rows="3"></textarea><br><br>
+        <input type="submit" value="Đặt hàng">
+    </div>
+</form>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    <style>
+        .khung-ngoai {
+            border: 2px solid #5b7db1;
+            width: 285px;             
+            padding: 15px;             
+            font-family: Arial;       
+        }
+        .duong-ke {
+            border: 0;
+            border-top: 1px solid #888;
+            margin: 10px 0;
+        }
+        .thut-le {
+            padding-left: 5px;
+        }
+    </style>
+<body >
+    <form class="khung-ngoai">
+        <div>
+            Username: <input type = "text" name = "name" value="06CDNTH"><br>
+            Password: <input type = "password" name = "password" value="123456"><br>
+            <input type = "submit" value = "Đăng nhập">
+        </div>
+            <hr class="duong-ke">
+        <div style="display: flex;">
+            Hobby:
+            <div class="thut-le">
+                <input type="checkbox" name="name" value="yes">Mucsic<br>
+                <input type="checkbox" name="name" value="yes">Sport<br>
+                <input type="checkbox" name="name" value="yes">Flim<br>
+            </div>
+        </div>
+            <hr class="duong-ke">
+        <div style="display: flex;">
+            User for:
+            <div class="thut-le">
+                <input type="radio" name="name" value = "yes">Home<br>
+                <input type="radio" name="name" value = "yes">Business<br>
+                <input type="radio" name="name" value = "yes">Govermment<br>
+                <input type="radio" name="name" value = "yes">Educational Institution<br>
+                <input type="radio" name="name" value = "yes">Other<br>
+            </div>
+        </div>
+            <hr class="duong-ke">
+        <div>
+           <input type="reset" name="name" value="Chuỗi reset">
+        </div>
+            <hr class="duong-ke">
+        <div>
+            <input type = "submit" name = "name" value = "OK">
+        </div>
+            <hr class="duong-ke" style="border-top: 3px double #888;">
+        <div>DROP BOX:<br>
+            <select name="name">
+                <option value="value1">Print/scan 150</option>
+                <option value="value2">Print/scan 300</option>
+        </div>
+
+    </form>
+</body>
+</html>
